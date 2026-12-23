@@ -14,7 +14,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-32 -32 64 64'%3E%3Cpath d='M30 0L-8-9L-24-24L-19-6L-19 6L-24 24L-8 9z' fill='%23ff6bcb'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap">
-<link rel="stylesheet" href="portfolio/estilo.css">
+<link rel="stylesheet" href="portfolio/estilo.css?v=3">
 </head>
 <body>
 <header class="topo">
@@ -45,7 +45,12 @@
 
 <section class="claro" id="projetos">
   <div class="meio">
-    <h2 data-en="Live projects">Projetos no ar</h2>
+    <h2 data-en="Projects">Projetos</h2>
+    <ul class="numeros">
+      <li><b>15</b> <span data-en="projects">projetos</span></li>
+      <li><b data-en="2,900+">2.900+</b> <span data-en="automated tests across three of them">testes automatizados em três deles</span></li>
+      <li><b>51</b> <span data-en="technologies used">tecnologias usadas</span></li>
+    </ul>
     <div class="grandes">
 <article class="caso grande">
   <a class="foto" href="https://chromewebstore.google.com/detail/ofpnmnchahohbhkkcenficnnmkfigfeh" tabindex="-1" aria-hidden="true"><img src="portfolio/automator.jpg" alt="" width="800" height="450" loading="lazy"></a>
@@ -122,6 +127,19 @@
   </div>
 </article>
     </div>
+    <h3 class="mais" data-en="More projects">Mais projetos</h3>
+    <ul class="lista">
+      <li><h4><a href="https://automator.rivelsec.com">Automator</a></h4><p><span data-en="Web platform for QA: copies cards between Azure DevOps boards by rule, opens bugs and generates test data.">Plataforma web para QA: copia cartões entre quadros do Azure DevOps por regras, abre bugs e gera massa de dados.</span></p><p class="stack">React&nbsp;· Node.js&nbsp;· PostgreSQL&nbsp;· Webhooks</p></li>
+      <li><h4><span data-en="Automator for mobile">Automator para celular</span></h4><p><span data-en="Records tests on top of other apps on Android and the iPhone simulator. Working, not published yet.">Grava testes por cima dos outros apps no Android e no simulador do iPhone. Funciona, mas ainda não está publicado.</span></p><p class="stack">Kotlin&nbsp;· Swift&nbsp;· React</p></li>
+      <li><h4><a href="https://test-playground-theta.vercel.app/">Test Playground</a></h4><p><span data-en="Hands-on challenges to learn web and API test automation. Open source.">Desafios práticos para aprender automação de testes web e de API. Código aberto.</span> <a class="cod" href="https://github.com/levircesar/test-playground" data-en="See the code">Ver o código</a></p><p class="stack">TypeScript&nbsp;· Playwright&nbsp;· Cypress</p></li>
+      <li><h4><a href="https://rivelsec.com">RivelSec</a></h4><p><span data-en="Website for RivelSec, a quality and development consultancy, in Portuguese and English.">Site da RivelSec, consultoria de qualidade e desenvolvimento, em português e inglês.</span></p><p class="stack">React&nbsp;· Tailwind CSS&nbsp;· Docker</p></li>
+      <li><h4><a href="https://cesarribeiroimoveis.com.br">César Ribeiro Imóveis</a></h4><p><span data-en="Website and property catalog for a real estate agent.">Site e catálogo de imóveis para um corretor.</span></p><p class="stack">Next.js&nbsp;· TypeScript&nbsp;· Firebase</p></li>
+      <li><h4><a href="https://levircesar.github.io/hit/" data-en="HIIT Timer">Treino HIIT</a></h4><p><span data-en="Interval training timer with adjustable levels and duration.">Cronômetro de treino intervalado, com níveis e duração ajustáveis.</span></p><p class="stack">JavaScript</p></li>
+      <li><h4><span data-en="Test results viewer">Visualizador de testes</span></h4><p><span data-en="Reads test result files and builds dashboards per system. Not published yet.">Lê o arquivo de resultados dos testes e monta painéis por sistema. Ainda não publicado.</span></p><p class="stack">React&nbsp;· TypeScript&nbsp;· Tailwind CSS</p></li>
+      <li><h4><span data-en="Links page">Página de links</span></h4><p><span data-en="Creates link pages with Google login, click counts and Pix payments. Not published yet.">Cria páginas de links com login do Google, contagem de cliques e Pix. Ainda não publicado.</span></p><p class="stack">Next.js&nbsp;· Firebase&nbsp;· Mercado Pago</p></li>
+      <li><h4><a href="https://imc-calculator-chi.vercel.app/" data-en="BMI calculator">Calculadora de IMC</a></h4><p><span data-en="Calculates body mass index in the browser.">Calcula o índice de massa corporal no navegador.</span></p><p class="stack">TypeScript&nbsp;· Next.js</p></li>
+    </ul>
+    <p class="cursos"><span data-en="Built in courses, early in my career:">Feitos em cursos, no começo da carreira:</span> <a href="https://ignews-ignite-sigma.vercel.app/">ig.news</a> <a href="https://proffylevir.vercel.app/">Proffy</a> <a href="https://moveit-next-wine.vercel.app/">Move.it</a> <a href="https://podcastr-next-lilac.vercel.app/">Podcastr</a> <a href="https://dtmoney-livid.vercel.app/">dt money</a></p>
   </div>
 </section>
 
@@ -132,7 +150,17 @@
     <div><h3 data-en="Development">Desenvolvimento</h3><p data-en="From database to interface, on web, mobile and browser extensions.">Do banco de dados à tela, na web, no celular e em extensões de navegador.</p><p class="stack">TypeScript&nbsp;· React&nbsp;· Node.js&nbsp;· Java&nbsp;· PostgreSQL&nbsp;· Docker</p></div>
     <div><h3>Forward Deployed</h3><p data-en="The field I study and practice today: getting close to whoever has the problem and connecting AI to the systems they already use.">A área que estudo e pratico hoje: chegar perto de quem tem o problema e ligar a IA aos sistemas que a pessoa já usa.</p><p class="stack">Gemini API&nbsp;· Claude Code&nbsp;· Azure DevOps&nbsp;· Jira&nbsp;· WhatsApp</p></div>
   </div>
-  <p class="extra"><span data-en="Learning test automation? Use the">Quer praticar automação de testes? Use o</span> <a href="https://test-playground-theta.vercel.app/">Test Playground</a>, <span data-en="a practice site I built for that.">um site que criei para isso.</span></p>
+  <h3 class="mais" data-en="Technologies">Tecnologias</h3>
+  <dl class="tec">
+    <div><dt data-en="Testing">Testes</dt><dd><ul><li>Playwright</li><li>Cypress</li><li>Selenium</li><li>Appium</li><li data-en="API testing">Testes de API</li><li data-en="Performance testing">Testes de performance</li><li>XCTest</li></ul></dd></div>
+    <div><dt data-en="Languages">Linguagens</dt><dd><ul><li>JavaScript</li><li>TypeScript</li><li>Java</li><li>Kotlin</li><li>Swift</li><li>Luau</li><li>SQL</li><li>HTML</li><li>CSS</li></ul></dd></div>
+    <div><dt data-en="Front end">Telas</dt><dd><ul><li>React</li><li>React Native</li><li>Expo</li><li>Next.js</li><li>Vite</li><li>Tailwind CSS</li><li>Ant Design</li><li>Three.js</li><li>PixiJS</li><li>Electron</li></ul></dd></div>
+    <div><dt data-en="Back end and data">Servidor e dados</dt><dd><ul><li>Node.js</li><li>Express</li><li>PostgreSQL</li><li>Prisma</li><li>Socket.IO</li><li>LiveKit</li><li>Firebase</li><li>MinIO</li></ul></dd></div>
+    <div><dt data-en="AI">IA</dt><dd><ul><li>Gemini API</li><li>Claude Code</li><li>MediaPipe</li></ul></dd></div>
+    <div><dt data-en="Delivery">Entrega</dt><dd><ul><li>Docker</li><li>GitHub Actions</li><li>Caddy</li><li>nginx</li><li>Vercel</li></ul></dd></div>
+    <div><dt data-en="Integrations">Integrações</dt><dd><ul><li>Azure DevOps</li><li>Jira</li><li>WhatsApp</li><li>Instagram</li><li>YouTube</li><li>Strava</li><li>Stripe</li><li>Asaas</li><li>Mercado Pago</li></ul></dd></div>
+  </dl>
+  <p class="extra" data-en="Also studied in courses and college: Spring Boot, Cucumber, MongoDB, Go and C.">Também estudei em cursos e na faculdade: Spring Boot, Cucumber, MongoDB, Go e C.</p>
 </section>
 
 <section class="contato" id="contato">
@@ -146,6 +174,6 @@
   </div>
 </section>
 </main>
-<script src="portfolio/pagina.js"></script>
+<script src="portfolio/pagina.js?v=2"></script>
 </body>
 </html>

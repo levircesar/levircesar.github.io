@@ -25,10 +25,18 @@ button{font:inherit;color:inherit;background:none;border:1px solid #42527f;borde
 dl{margin:18px 0}dt{font-weight:600}dd{margin:2px 0 12px;color:var(--cinza)}
 .stack{font:14px/1.6 var(--mono);color:var(--cinza);margin:0}
 .trio,.tres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}.trio .foto{margin-bottom:20px}
+ul{list-style:none;margin:0;padding:0}
+.numeros{display:flex;flex-wrap:wrap;gap:12px 48px;margin-top:20px;color:var(--cinza)}.numeros b{font-size:30px;font-weight:800;color:var(--tinta);margin-right:4px;font-variant-numeric:tabular-nums}
+.mais{font-size:28px;margin-top:80px}
+.lista{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin-top:20px}.lista li{padding:22px 0;border-top:1px solid #cbd5ea}
+h4{font-size:20px;font-weight:600;margin:0;line-height:1.2}.lista p{margin:6px 0;color:var(--cinza)}.lista a{text-decoration-color:#9db0dc}.lista a:hover{text-decoration-color:currentColor}.cod{color:var(--tinta)}
+.cursos{margin:32px 0 0;padding-top:22px;border-top:1px solid #cbd5ea;color:var(--cinza)}.cursos a{color:var(--tinta);margin-left:14px;display:inline-block;text-decoration-color:#9db0dc}
+.tec{margin:20px 0 28px}.tec>div{display:grid;grid-template-columns:180px minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid #26345f}.tec dd{margin:0}.tec ul{display:flex;flex-wrap:wrap;gap:4px 22px;color:var(--nevoa)}
 .faco{padding-block:88px}.tres{margin:40px 0}.tres p{color:var(--nevoa);margin:12px 0}.tres .stack{color:var(--verde)}
 .extra{color:var(--nevoa);margin:0}.extra a{color:var(--luz)}
 .contato{background:var(--noite2);padding:72px 0}.contato .meio{display:flex;gap:40px;align-items:center}.contato img{border-radius:50%;flex:none}
 .contato p{color:var(--nevoa);max-width:38em;margin:16px 0 24px}
 @media(max-width:860px){.abre,.grande,.grande:nth-child(even){grid-template-columns:minmax(0,1fr)}.abre{padding-top:24px;gap:32px}.grande{gap:22px}.grande:nth-child(even) .foto{order:0}#ceu{height:260px}.trio,.tres{grid-template-columns:minmax(0,1fr);gap:48px}.tres{gap:32px}.contato .meio{flex-direction:column;align-items:flex-start}}
+@media(max-width:860px){.lista{grid-template-columns:minmax(0,1fr)}.tec>div{grid-template-columns:minmax(0,1fr);gap:4px}}
 @media(max-width:560px){.topo nav{gap:14px;font-size:15px}.topo nav a[href="#faco"]{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.foto img{transition:none}}
