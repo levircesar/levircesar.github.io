@@ -1,231 +1,151 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Levir Lemos | Portfolio QA & Automação</title>
-    <!-- Carrega o Tailwind CSS CDN para estilização -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-        /* Define a fonte Inter como padrão */
-        :root {
-            --cor-principal: #1f2937; /* Cinza escuro */
-            --cor-secundaria: #374151; /* Cinza médio */
-            --cor-destaque: #3b82f6; /* Azul */
-            --cor-texto: #f9fafb; /* Branco muito claro */
-        }
-
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: var(--cor-principal);
-            color: var(--cor-texto);
-        }
-        /* Estilização para o SVG de link */
-        .link-icon {
-            stroke: var(--cor-destaque);
-            transition: transform 0.2s;
-        }
-        .project-card:hover .link-icon {
-            transform: translateX(4px);
-        }
-        /* Estilo para links e botões */
-        .btn-primary {
-            display: inline-flex;
-            align-items: center;
-            padding: 0.5rem 1rem;
-            border-radius: 0.5rem;
-            background-color: var(--cor-destaque);
-            color: white;
-            font-weight: 600;
-            transition: background-color 0.2s, transform 0.1s;
-        }
-        .btn-primary:hover {
-            background-color: #2563eb;
-            transform: translateY(-1px);
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Levir César · QA, desenvolvimento e IA aplicada</title>
+<meta name="description" content="Portfólio de Levir César, QA Sênior em Fortaleza. Entendo o problema, desenvolvo com IA, testo e coloco no ar.">
+<meta property="og:title" content="Levir César · QA, desenvolvimento e IA aplicada">
+<meta property="og:description" content="Entendo o problema, desenvolvo com IA, testo e coloco no ar.">
+<meta property="og:image" content="https://levircesar.github.io/portfolio/automator.jpg">
+<meta property="og:url" content="https://levircesar.github.io/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://levircesar.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-32 -32 64 64'%3E%3Cpath d='M30 0L-8-9L-24-24L-19-6L-19 6L-24 24L-8 9z' fill='%23ff6bcb'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="portfolio/estilo.css">
 </head>
-<body class="min-h-screen antialiased">
-
-    <!-- Container Principal do Portfolio -->
-    <div class="container mx-auto px-4 py-8 md:py-16 max-w-4xl">
-
-        <!-- Seção do Perfil e Contato -->
-        <header class="flex flex-col md:flex-row items-center justify-between p-6 bg-gray-800 rounded-2xl shadow-2xl mb-12">
-            
-            <div class="flex items-center space-x-6">
-                <!-- Foto de Perfil -->
-                <img 
-                    src="https://avatars.githubusercontent.com/u/42752810?s=400&u=4cb9a597839194b156c2e232a742151af17ead5c&v=4" 
-                    alt="Foto de Perfil de Levir Lemos"
-                    class="w-24 h-24 rounded-full object-cover border-4 border-cor-destaque shadow-xl"
-                >
-                
-                <!-- Informações do Perfil -->
-                <div>
-                    <h1 class="text-3xl font-bold text-cor-texto">Levir Lemos</h1>
-                    <p class="text-cor-destaque font-medium">Quality Assurance Analyst & Test Automation Specialist</p>
-                    <p class="text-sm text-gray-400 mt-1">SDET | Playwright | Cypress | Selenium</p>
-                </div>
-            </div>
-
-            <!-- Botão de Ação/Link (Exemplo: GitHub) -->
-            <div class="mt-6 md:mt-0">
-                <a href="https://github.com/levircesar" target="_blank" class="btn-primary">
-                    <!-- Ícone de GitHub (SVG simples) -->
-                    <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.082-.742.083-.727.083-.727 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.304.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.046.138 3.003.404 2.292-1.552 3.301-1.23 3.301-1.23.653 1.653.242 2.874.118 3.176.766.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.559 21.791 24 17.227 24 12c0-6.627-5.373-12-12-12z"/></svg>
-                    Acessar GitHub
-                </a>
-            </div>
-        </header>
-
-        <!-- Seção Sobre o Criador (Bio) -->
-        <section class="mb-12 p-6 bg-gray-800 rounded-xl shadow-lg">
-            <h2 class="text-2xl font-semibold mb-4 border-b border-gray-700 pb-2">Sobre o Criador</h2>
-            <p class="text-lg text-gray-300 leading-relaxed">
-                Olá pessoal! Trabalho como SDET (Software Development Engineer in Test) e 
-                tenho experiência com <span class="text-cor-destaque font-bold">Playwright, Cypress, Selenium</span> e outras ferramentas
-                de teste. Criei esta plataforma para democratizar o aprendizado de 
-                automação de testes e ajudar a comunidade QA, compartilhando conhecimento prático.
-            </p>
-        </section>
-
-        <!-- Seções de Formação e Especialidade -->
-        <div class="grid md:grid-cols-2 gap-8 mb-12">
-            <!-- Formação -->
-            <div class="p-6 bg-gray-800 rounded-xl shadow-lg">
-                <h3 class="text-xl font-semibold mb-3 border-b border-gray-700 pb-2">Formação</h3>
-                <ul class="space-y-2 text-gray-300">
-                    <li class="flex items-center">
-                        <svg class="w-5 h-5 mr-2 text-cor-destaque" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14v8M12 18h.01"/></svg>
-                        Bacharel em Sistemas de Informação
-                    </li>
-                </ul>
-            </div>
-
-            <!-- Especialidade -->
-            <div class="p-6 bg-gray-800 rounded-xl shadow-lg">
-                <h3 class="text-xl font-semibold mb-3 border-b border-gray-700 pb-2">Especialidade</h3>
-                <ul class="space-y-2 text-gray-300">
-                    <li class="flex items-center">
-                        <svg class="w-5 h-5 mr-2 text-cor-destaque" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-                        Test Automation & QA
-                    </li>
-                </ul>
-            </div>
-        </div>
-
-
-        <!-- Seção de Projetos -->
-        <section class="p-6 bg-gray-800 rounded-xl shadow-lg">
-            <h2 class="text-2xl font-semibold mb-6 border-b border-gray-700 pb-2">Meus Projetos (GitHub Pages)</h2>
-            <p class="text-gray-400 mb-6 italic">Clique para visualizar a demonstração de cada projeto (substitua `levircesar` pela URL base do seu GitHub Pages).</p>
-
-            <!-- Grid de Projetos -->
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-                
-                <!-- Lista de Projetos identificados na imagem -->
-                
-                <!-- Projeto Projeto_02 -->
-                <a href="https://levircesar.github.io/Projeto_02" target="_blank" class="project-card block p-5 bg-gray-700 rounded-xl transition duration-300 hover:bg-gray-600 hover:shadow-xl">
-                    <div class="flex items-center justify-between">
-                        <h4 class="text-lg font-bold">Projeto_02</h4>
-                        <svg class="link-icon w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-                    </div>
-                    <p class="text-sm text-gray-400 mt-1">Demonstração web do projeto Projeto 02.</p>
-                </a>
-
-                <!-- Projeto cesar-ribeiro-corretor -->
-                <a href="https://levircesar.github.io/cesar-ribeiro-corretor" target="_blank" class="project-card block p-5 bg-gray-700 rounded-xl transition duration-300 hover:bg-gray-600 hover:shadow-xl">
-                    <div class="flex items-center justify-between">
-                        <h4 class="text-lg font-bold">Cesar Ribeiro Corretor</h4>
-                        <svg class="link-icon w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-                    </div>
-                    <p class="text-sm text-gray-400 mt-1">Demonstração web do projeto Cesar Ribeiro Corretor.</p>
-                </a>
-                
-                <!-- Projeto flood -->
-                <a href="https://levircesar.github.io/flood" target="_blank" class="project-card block p-5 bg-gray-700 rounded-xl transition duration-300 hover:bg-gray-600 hover:shadow-xl">
-                    <div class="flex items-center justify-between">
-                        <h4 class="text-lg font-bold">Flood</h4>
-                        <svg class="link-icon w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-                    </div>
-                    <p class="text-sm text-gray-400 mt-1">Demonstração web do projeto Flood.</p>
-                </a>
-                
-                <!-- Projeto hit -->
-                <a href="https://levircesar.github.io/hit" target="_blank" class="project-card block p-5 bg-gray-700 rounded-xl transition duration-300 hover:bg-gray-600 hover:shadow-xl">
-                    <div class="flex items-center justify-between">
-                        <h4 class="text-lg font-bold">Hit</h4>
-                        <svg class="link-icon w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-                    </div>
-                    <p class="text-sm text-gray-400 mt-1">Demonstração web do projeto Hit.</p>
-                </a>
-
-                <!-- Projeto imc -->
-                <a href="https://levircesar.github.io/imc" target="_blank" class="project-card block p-5 bg-gray-700 rounded-xl transition duration-300 hover:bg-gray-600 hover:shadow-xl">
-                    <div class="flex items-center justify-between">
-                        <h4 class="text-lg font-bold">Calculadora IMC</h4>
-                        <svg class="link-icon w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-                    </div>
-                    <p class="text-sm text-gray-400 mt-1">Demonstração web de Calculadora de IMC.</p>
-                </a>
-                
-                <!-- Projeto pixel-lemos -->
-                <a href="https://levircesar.github.io/pixel-lemos" target="_blank" class="project-card block p-5 bg-gray-700 rounded-xl transition duration-300 hover:bg-gray-600 hover:shadow-xl">
-                    <div class="flex items-center justify-between">
-                        <h4 class="text-lg font-bold">Pixel Lemos</h4>
-                        <svg class="link-icon w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-                    </div>
-                    <p class="text-sm text-gray-400 mt-1">Demonstração web do projeto Pixel Lemos.</p>
-                </a>
-                
-                <!-- Projeto respeitador -->
-                <a href="https://levircesar.github.io/respeitador" target="_blank" class="project-card block p-5 bg-gray-700 rounded-xl transition duration-300 hover:bg-gray-600 hover:shadow-xl">
-                    <div class="flex items-center justify-between">
-                        <h4 class="text-lg font-bold">Respeitador</h4>
-                        <svg class="link-icon w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-                    </div>
-                    <p class="text-sm text-gray-400 mt-1">Demonstração web do projeto Respeitador.</p>
-                </a>
-                
-                <!-- Projeto shalom-ellery -->
-                <a href="https://levircesar.github.io/shalom-ellery" target="_blank" class="project-card block p-5 bg-gray-700 rounded-xl transition duration-300 hover:bg-gray-600 hover:shadow-xl">
-                    <div class="flex items-center justify-between">
-                        <h4 class="text-lg font-bold">Shalom Ellery</h4>
-                        <svg class="link-icon w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-                    </div>
-                    <p class="text-sm text-gray-400 mt-1">Demonstração web do projeto Shalom Ellery.</p>
-                </a>
-                
-                <!-- Projeto site2 -->
-                <a href="https://levircesar.github.io/site2" target="_blank" class="project-card block p-5 bg-gray-700 rounded-xl transition duration-300 hover:bg-gray-600 hover:shadow-xl">
-                    <div class="flex items-center justify-between">
-                        <h4 class="text-lg font-bold">Site 2</h4>
-                        <svg class="link-icon w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-                    </div>
-                    <p class="text-sm text-gray-400 mt-1">Demonstração web do projeto Site 2.</p>
-                </a>
-
-                <!-- Projeto web-desing-express -->
-                <a href="https://levircesar.github.io/web-desing-express" target="_blank" class="project-card block p-5 bg-gray-700 rounded-xl transition duration-300 hover:bg-gray-600 hover:shadow-xl">
-                    <div class="flex items-center justify-between">
-                        <h4 class="text-lg font-bold">Web Design Express</h4>
-                        <svg class="link-icon w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-                    </div>
-                    <p class="text-sm text-gray-400 mt-1">Demonstração web do projeto Web Design Express.</p>
-                </a>
-                
-            </div>
-            
-        </section>
-
+<body>
+<header class="topo">
+  <a class="nome" href="#inicio">Levir César</a>
+  <nav>
+    <a href="#projetos" data-en="Projects">Projetos</a>
+    <a href="#faco" data-en="What I do">O que faço</a>
+    <a href="#contato" data-en="Contact">Contato</a>
+    <button id="idioma" lang="en" aria-label="Switch to English">EN</button>
+  </nav>
+</header>
+<main>
+<section class="abre" id="inicio">
+  <div class="fala">
+    <h1 data-en="I turn real problems into software people use.">Transformo problema real em software que as pessoas usam.</h1>
+    <p data-en="I'm a Senior QA at Cagece, in Brazil, and I build products with AI. I understand the problem, build, test, ship and follow up with the people who use it.">Sou QA Sênior na Cagece e desenvolvo produtos com IA. Entendo o problema, construo, testo, coloco no ar e acompanho quem usa.</p>
+    <div class="botoes">
+      <a class="cheio" href="#projetos" data-en="See projects">Ver projetos</a>
+      <a href="https://www.linkedin.com/in/levirlemos">LinkedIn</a>
+      <a href="https://github.com/levircesar">GitHub</a>
     </div>
+  </div>
+  <div class="jogo">
+    <canvas id="ceu" aria-hidden="true"></canvas>
+    <div class="placar"><span><span data-en="Bugs fixed:">Bugs corrigidos:</span> <b id="pontos">0</b></span><button id="pausa" data-en="Pause">Pausar</button></div>
+  </div>
+</section>
 
-    <!-- Rodapé -->
-    <footer class="mt-12 py-6 text-center text-gray-500 text-sm border-t border-gray-700">
-        <p>&copy; 2023 Levir Lemos. Desenvolvido com HTML e Tailwind CSS. Todos os direitos reservados.</p>
-    </footer>
+<section class="claro" id="projetos">
+  <div class="meio">
+    <h2 data-en="Live projects">Projetos no ar</h2>
+    <div class="grandes">
+<article class="caso grande">
+  <a class="foto" href="https://chromewebstore.google.com/detail/ofpnmnchahohbhkkcenficnnmkfigfeh" tabindex="-1" aria-hidden="true"><img src="portfolio/automator.jpg" alt="" width="800" height="450" loading="lazy"></a>
+  <div>
+    <h3><a href="https://chromewebstore.google.com/detail/ofpnmnchahohbhkkcenficnnmkfigfeh">Automator Evidências Local</a></h3>
+    <dl>
+      <dt data-en="Problem">Problema</dt><dd data-en="Building test evidence by hand: take a screenshot, paste it into Word, describe the step, repeat.">Montar evidência de teste na mão: tirar print, colar no Word, escrever o passo e repetir.</dd>
+      <dt data-en="What I built">O que fiz</dt><dd data-en="A browser extension that records the test and generates the Word or PDF file. It also opens a pre-filled bug in Azure DevOps or Jira.">Uma extensão que grava o teste e gera o Word ou PDF. Também abre o bug preenchido no Azure DevOps ou no Jira.</dd>
+      <dt data-en="Where it is">Onde está</dt><dd data-en="Live on the Chrome Web Store. No login and no server in between.">Publicada na Chrome Web Store. Funciona sem login e sem servidor no meio.</dd>
+    </dl>
+    <p class="stack">JavaScript&nbsp;· React&nbsp;· Azure DevOps&nbsp;· Jira</p>
+  </div>
+</article>
+<article class="caso grande">
+  <a class="foto" href="https://lourdesdoellery.com.br" tabindex="-1" aria-hidden="true"><img src="portfolio/paroquia.jpg" alt="" width="800" height="450" loading="lazy"></a>
+  <div>
+    <h3><a href="https://lourdesdoellery.com.br">Paróquia N. Sra. de Lourdes</a></h3>
+    <dl>
+      <dt data-en="Problem">Problema</dt><dd data-en="The parish needed to publish news, answer messages and run its social media without relying on a developer.">A paróquia precisava publicar notícias, atender mensagens e cuidar das redes sem depender de um programador.</dd>
+      <dt data-en="What I built">O que fiz</dt><dd data-en="A website and admin panel connected to WhatsApp and Instagram, with AI to help write the news.">Site e painel integrados ao WhatsApp e ao Instagram, com IA para ajudar a escrever as notícias.</dd>
+      <dt data-en="Where it is">Onde está</dt><dd data-en="Live, and used by the parish team every day.">No ar, e a equipe da paróquia usa no dia a dia.</dd>
+    </dl>
+    <p class="stack">React&nbsp;· Node.js&nbsp;· PostgreSQL&nbsp;· WhatsApp&nbsp;· Instagram</p>
+  </div>
+</article>
+<article class="caso grande">
+  <a class="foto" href="https://salinhaonline.com.br" tabindex="-1" aria-hidden="true"><img src="portfolio/salinha.jpg" alt="" width="800" height="450" loading="lazy"></a>
+  <div>
+    <h3><a href="https://salinhaonline.com.br">Salinha Online</a></h3>
+    <dl>
+      <dt data-en="Problem">Problema</dt><dd data-en="In remote work, a two-minute chat turns into a scheduled meeting.">No trabalho remoto, uma conversa de dois minutos vira reunião marcada.</dd>
+      <dt data-en="What I built">O que fiz</dt><dd data-en="A virtual office in the browser: walk up to someone and the audio turns on. Meetings become written notes.">Um escritório virtual no navegador: você anda até a pessoa e a voz liga sozinha. A reunião vira ata.</dd>
+      <dt data-en="Where it is">Onde está</dt><dd data-en="Live, with a free plan.">No ar, com plano gratuito.</dd>
+    </dl>
+    <p class="stack">React&nbsp;· Node.js&nbsp;· LiveKit&nbsp;· PostgreSQL</p>
+  </div>
+</article>
+    </div>
+    <div class="trio">
+<article class="caso">
+  <a class="foto" href="https://lystfit.com" tabindex="-1" aria-hidden="true"><img src="portfolio/lystfit.jpg" alt="" width="800" height="450" loading="lazy"></a>
+  <div>
+    <h3><a href="https://lystfit.com">LystFit</a></h3>
+    <dl>
+      <dt data-en="Problem">Problema</dt><dd data-en="Personal trainers juggle PDFs, WhatsApp, payments and spreadsheets.">O personal trainer divide o trabalho entre PDF, WhatsApp, Pix e planilha.</dd>
+      <dt data-en="What I built">O que fiz</dt><dd data-en="One app for workouts, diet, coaching and payments, with AI-assisted workout plans.">Um app com treino, dieta, consultoria e pagamentos, e fichas montadas com IA.</dd>
+      <dt data-en="Where it is">Onde está</dt><dd data-en="Live on the web.">No ar, na web.</dd>
+    </dl>
+    <p class="stack">React&nbsp;· Node.js&nbsp;· Pix&nbsp;· IA</p>
+  </div>
+</article>
+<article class="caso">
+  <a class="foto" href="https://salinhaonline.com.br/rh/" tabindex="-1" aria-hidden="true"><img src="portfolio/entrevista.jpg" alt="" width="800" height="450" loading="lazy"></a>
+  <div>
+    <h3><a href="https://salinhaonline.com.br/rh/">Entrevista RH 3D</a></h3>
+    <dl>
+      <dt data-en="Problem">Problema</dt><dd data-en="Practicing interviews alone gives you no feedback.">Treinar entrevista sozinho não dá retorno nenhum.</dd>
+      <dt data-en="What I built">O que fiz</dt><dd data-en="A 3D simulator where AI asks questions out loud, adapts them and scores your answers.">Um simulador em 3D em que a IA pergunta por voz, adapta as perguntas e avalia as respostas.</dd>
+      <dt data-en="Where it is">Onde está</dt><dd data-en="Live, in six languages.">No ar, em seis idiomas.</dd>
+    </dl>
+    <p class="stack">Three.js&nbsp;· React&nbsp;· Gemini</p>
+  </div>
+</article>
+<article class="caso">
+  <a class="foto" href="https://www.roblox.com/games/86567004538115" tabindex="-1" aria-hidden="true"><img src="portfolio/batalha.jpg" alt="" width="800" height="450" loading="lazy"></a>
+  <div>
+    <h3><a href="https://www.roblox.com/games/86567004538115">Batalha Espacial</a></h3>
+    <dl>
+      <dt data-en="Problem">Problema</dt><dd data-en="New multiplayer games tend to have empty rooms.">Jogo multiplayer novo costuma ter sala vazia.</dd>
+      <dt data-en="What I built">O que fiz</dt><dd data-en="A spaceship game where bots fill empty seats and leave as people join.">Um jogo de naves em que bots ocupam os lugares vagos e saem quando chega gente.</dd>
+      <dt data-en="Where it is">Onde está</dt><dd data-en="Published on Roblox.">Publicado no Roblox.</dd>
+    </dl>
+    <p class="stack">Luau&nbsp;· Roblox Studio</p>
+  </div>
+</article>
+    </div>
+  </div>
+</section>
 
+<section class="meio faco" id="faco">
+  <h2 data-en="What I do">O que faço</h2>
+  <div class="tres">
+    <div><h3 data-en="Quality">Qualidade</h3><p data-en="Test automation, API and performance testing. I test what I build and what others build.">Automação de testes, API e performance. Testo o que construo e o que os outros constroem.</p><p class="stack">Playwright&nbsp;· Cypress&nbsp;· Selenium&nbsp;· Appium&nbsp;· CI/CD</p></div>
+    <div><h3 data-en="Development">Desenvolvimento</h3><p data-en="From database to interface, on web, mobile and browser extensions.">Do banco de dados à tela, na web, no celular e em extensões de navegador.</p><p class="stack">TypeScript&nbsp;· React&nbsp;· Node.js&nbsp;· Java&nbsp;· PostgreSQL&nbsp;· Docker</p></div>
+    <div><h3>Forward Deployed</h3><p data-en="The field I study and practice today: getting close to whoever has the problem and connecting AI to the systems they already use.">A área que estudo e pratico hoje: chegar perto de quem tem o problema e ligar a IA aos sistemas que a pessoa já usa.</p><p class="stack">Gemini API&nbsp;· Claude Code&nbsp;· Azure DevOps&nbsp;· Jira&nbsp;· WhatsApp</p></div>
+  </div>
+  <p class="extra"><span data-en="Learning test automation? Use the">Quer praticar automação de testes? Use o</span> <a href="https://test-playground-theta.vercel.app/">Test Playground</a>, <span data-en="a practice site I built for that.">um site que criei para isso.</span></p>
+</section>
+
+<section class="contato" id="contato">
+  <div class="meio">
+    <img src="portfolio/levir.jpg" alt="Levir César" width="150" height="150" loading="lazy">
+    <div>
+      <h2 data-en="Got a problem AI could solve?">Tem um problema que IA pode resolver?</h2>
+      <p data-en="I'm based in Fortaleza, Brazil, and have a bachelor's degree in Information Systems. Most of the code is private, but I'm happy to show how each project was built. Message me on LinkedIn.">Moro em Fortaleza e sou bacharel em Sistemas de Informação. O código da maioria dos projetos é privado, mas mostro como cada um foi feito. Me chama no LinkedIn.</p>
+      <div class="botoes"><a class="cheio" href="https://www.linkedin.com/in/levirlemos" data-en="Talk on LinkedIn">Conversar no LinkedIn</a><a href="https://github.com/levircesar">GitHub</a><a href="https://rivelsec.com">RivelSec</a></div>
+    </div>
+  </div>
+</section>
+</main>
+<script src="portfolio/pagina.js"></script>
 </body>
 </html>
